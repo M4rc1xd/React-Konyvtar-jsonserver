@@ -1,10 +1,21 @@
 import type { Book } from "./Book";
 
-interface kiirasProps {
+interface KiirasProps {
   books: Book[];
+  onSave: (updatedBook: Book) => void;
 }
 
 export default function Kiiras({ books }: kiirasProps) {
+    
+  {books.map((book) => {
+  const handleSave = async () => {
+    await fetch(`http://localhost:3000/books/${book.id}`, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(book),
+    });
+  };
+
   return (
     <>
       {books.map((book) => (
@@ -15,13 +26,13 @@ export default function Kiiras({ books }: kiirasProps) {
         >
           <div className="card-body">
             <label>Title: </label>
-            <input type="text" value={book.title}></input>
+            <input type="text" defaultValue={book.title} />
             <label>Author: </label>
-            <input type="text" value={book.author}></input>
+            <input type="text" defaultValue={book.author} />
             <label>Year: </label>
-            <input type="text" value={book.year}></input>
+            <input type="text" defaultValue={book.year} />
             <label>Category: </label>
-            <select value={book.category}>
+            <select defaultValue={book.category}>
               <option value="Dystopian">Dystopian</option>
               <option value="Classic">Classic</option>
               <option value="Fantasy">Fantasy</option>
@@ -32,12 +43,19 @@ export default function Kiiras({ books }: kiirasProps) {
               <option value="Thriller">Thriller</option>
             </select>
             <label>Available: </label>
-            <input type="checkbox" checked={book.isAvailable}></input>
+            <input type="checkbox" defaultChecked={book.isAvailable} />
             <label>Rating: </label>
-            <input type="number" value={book.rating}></input>
+            <input
+              min="1"
+              max="10"
+              type="number"
+              defaultValue={book.rating}
+            />
             <label>Cover Color: </label>
-            <input type="text" value={book.coverColor}></input>
-            <button className="btn btn-success">Mentes</button>
+            <input type="text" defaultValue={book.coverColor} />
+            <button className="btn btn-success" onClick={() => {}}>
+              Mentes
+            </button>
           </div>
         </div>
       ))}

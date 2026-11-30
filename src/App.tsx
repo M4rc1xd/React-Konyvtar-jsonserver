@@ -21,7 +21,9 @@ function App() {
 
   return (
     <>
+    <div style={{display: "flex", justifyContent: "center", alignItems: "center", flexWrap: "wrap"}}>
   <Kiiras books={books} />
+  </div>
     </>
   )
 }

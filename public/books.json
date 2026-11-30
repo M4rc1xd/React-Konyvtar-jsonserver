@@ -7,7 +7,7 @@
     "year": 1949,
     "category": "Dystopian",
     "isAvailable": true,
-    "rating": 4.5,
+    "rating": 5,
     "coverColor": "#3b82f6"
   },
   {
@@ -17,7 +17,7 @@
     "year": 1960,
     "category": "Classic",
     "isAvailable": true,
-    "rating": 4.4,
+    "rating": 4,
     "coverColor": "#10b981"
   },
   {
@@ -27,7 +27,7 @@
     "year": 1925,
     "category": "Classic",
     "isAvailable": false,
-    "rating": 4.2,
+    "rating": 2,
     "coverColor": "#f59e0b"
   },
   {
@@ -37,7 +37,7 @@
     "year": 1937,
     "category": "Fantasy",
     "isAvailable": true,
-    "rating": 4.7,
+    "rating": 7,
     "coverColor": "#8b5cf6"
   },
   {
@@ -47,7 +47,7 @@
     "year": 1813,
     "category": "Romance",
     "isAvailable": true,
-    "rating": 4.3,
+    "rating": 3,
     "coverColor": "#ec4899"
   },
   {
@@ -57,7 +57,7 @@
     "year": 1965,
     "category": "Science Fiction",
     "isAvailable": true,
-    "rating": 4.6,
+    "rating": 6,
     "coverColor": "#06b6d4"
   },
   {
@@ -67,7 +67,7 @@
     "year": 1951,
     "category": "Literary Fiction",
     "isAvailable": false,
-    "rating": 3.9,
+    "rating": 9,
     "coverColor": "#64748b"
   },
   {
@@ -77,7 +77,7 @@
     "year": 1997,
     "category": "Fantasy",
     "isAvailable": true,
-    "rating": 4.8,
+    "rating": 8,
     "coverColor": "#a855f7"
   },
   {
@@ -87,7 +87,7 @@
     "year": 2018,
     "category": "Non-Fiction",
     "isAvailable": true,
-    "rating": 4.5,
+    "rating": 5,
     "coverColor": "#14b8a6"
   },
   {
@@ -97,7 +97,7 @@
     "year": 2019,
     "category": "Thriller",
     "isAvailable": false,
-    "rating": 4.1,
+    "rating": 4,
     "coverColor": "#ef4444"
   }
 ]

@@ -1,6 +1,7 @@
 import './App.css'
 import { useState, useEffect } from 'react'
 import type { Book } from './components/Book'
+import Kiiras from './components/kiiras'
 
 function App() {
   const [books, setBooks] = useState<Book[]>([])
@@ -20,6 +21,7 @@ function App() {
 
   return (
     <>
+  <Kiiras books={books} />
     </>
   )
 }
